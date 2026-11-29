@@ -1,6 +1,6 @@
 ﻿namespace Generics.Courses;
 
-public class Course
+public class Course : IHasId
 {
 
     public int Id { get; set; }
