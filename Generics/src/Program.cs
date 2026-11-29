@@ -12,6 +12,7 @@ public class Program
         Student student4 = new Student(4, "Ali");
 
         Store<Student> store = new Store<Student>();
+
         
         
     }
