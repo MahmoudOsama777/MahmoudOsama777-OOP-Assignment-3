@@ -1,4 +1,4 @@
-﻿namespace Generics.src;
+﻿namespace Generics.Students;
 
 public class Student
 {

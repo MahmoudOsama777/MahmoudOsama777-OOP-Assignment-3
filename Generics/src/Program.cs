@@ -1,5 +1,6 @@
-﻿using Generics.src;
+﻿
 
+using Generics.Students;
 namespace Generics;
 
 public class Program
@@ -20,8 +21,5 @@ public class Program
 
         foreach (Student student in studentStore.GetAll())
             Console.WriteLine($"ID: {student.Id} ,Name: {student.Name}");
-
-        
-
     }
 }
