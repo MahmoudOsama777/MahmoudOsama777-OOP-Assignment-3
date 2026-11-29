@@ -1,4 +1,6 @@
-﻿namespace Generics.Students;
+﻿using Generics.Interfaces;
+
+namespace Generics.Models;
 
 public class Student : IHasId
 {

@@ -1,4 +1,4 @@
-﻿namespace Generics;
+﻿namespace Generics.Interfaces;
 
 public interface IHasId
 {

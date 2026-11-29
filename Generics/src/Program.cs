@@ -1,6 +1,5 @@
-﻿
+﻿using Generics.Models;
 
-using Generics.Students;
 namespace Generics;
 
 public class Program
@@ -12,6 +11,8 @@ public class Program
         Student student3 = new Student(3, "Mohammed");
         Student student4 = new Student(4, "Ali");
 
+        Store<Student> store = new Store<Student>();
+        
         
     }
 }

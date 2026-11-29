@@ -1,4 +1,6 @@
-﻿namespace Generics.Courses;
+﻿using Generics.Interfaces;
+
+namespace Generics.Models;
 
 public class Course : IHasId
 {

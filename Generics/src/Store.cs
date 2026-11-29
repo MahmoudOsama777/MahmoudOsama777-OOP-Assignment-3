@@ -1,38 +1,32 @@
-﻿using Generics.Students;
+﻿using Generics.Interfaces;
 
 namespace Generics;
 
 public class Store<T>
     where T : IHasId
 {
-    private readonly List<T> _items = new List<T>();
+    private readonly Dictionary<int,T> _items = new Dictionary<int, T>();
 
     public void Add(T item)
     {
-        _items.Add(item);
+        _items.Add(item.Id,item);
     }
 
     public T? GetByID(int id)
     {
-        foreach (T item in _items)
-        {
-            if (item.Id == id)
-                return item;
-        }
-        return default;
+        if (_items.ContainsKey(id))
+            throw new InvalidOperationException("Item with the same Id already exists.");
+
+        return _items[id];
     }
 
-    public IEnumerable<T> GetAll()
+    public IReadOnlyDictionary<int,T> GetAll()
     {
         return _items;
     }
 
     public void Remove(int id)
     {
-        for (int i = 0; i < _items.Count; i++)
-        {
-            if (_items[i].Id == id)
-                _items.RemoveAt(i);
-        }
+        _items.Remove(id);
     }
 }
