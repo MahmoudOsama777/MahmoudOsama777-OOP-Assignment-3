@@ -19,9 +19,9 @@ public class Program
         studentStore.Add(student4);
 
         foreach (Student student in studentStore.GetAll())
-        {
             Console.WriteLine($"ID: {student.Id} ,Name: {student.Name}");
-        }
+
+        
 
     }
 }
