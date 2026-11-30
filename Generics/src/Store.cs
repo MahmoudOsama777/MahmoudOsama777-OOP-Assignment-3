@@ -14,8 +14,8 @@ public class Store<T>
 
     public T? GetByID(int id)
     {
-        if (_items.ContainsKey(id))
-            throw new InvalidOperationException("Item with the same Id already exists.");
+        if (!_items.ContainsKey(id))
+            throw new InvalidOperationException("Item was nout found.");
 
         return _items[id];
     }

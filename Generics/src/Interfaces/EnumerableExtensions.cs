@@ -11,10 +11,11 @@ public static class EnumerableExtensions
 
         foreach (var item in value) 
         {
-            if (++index >= pageSize)
-                yield break;
 
             yield return item;
+
+            if (++index >= pageSize)
+                yield break;
         }
     }
 
